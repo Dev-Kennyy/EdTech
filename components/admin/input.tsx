@@ -13,7 +13,7 @@ export default function Input({ type, placeholder }: InputProps) {
       <input
         type={type}
         placeholder={placeholder}
-        className="rounded-4xl text-inputColor border border-inputBorder w-65.5 h-[40px] px-3 py-2 text-[12px] pl-10"
+        className="rounded-4xl text-inputColor border border-inputBorder w-[182px] md:w-[230px] h-[30px] px-3 py-2 text-[12px] pl-10"
       />
     </div>
   );

@@ -1,5 +1,3 @@
-import { Calendar, Home, Inbox, Search, Settings } from "lucide-react";
-
 import {
   Sidebar,
   SidebarContent,
@@ -11,17 +9,24 @@ import {
   SidebarMenuItem,
 } from "@/components/ui/sidebar";
 import { staticSchool } from "@/data/staticSchool";
+import Dashboard from "./icons/Dashboard";
+import AcademicCap from "./icons/AcademicCap";
+import Calendar from "./icons/Calendar";
+import Message from "./icons/Message";
+import Finance from "./icons/Finance";
+import Announcement from "./icons/Announcement";
+import Settings from "./icons/Settings";
 
 const items = [
   {
-    title: "Home",
+    title: "Dashboard",
     url: "#",
-    icon: Home,
+    icon: Dashboard,
   },
   {
-    title: "Inbox",
+    title: "Academics",
     url: "#",
-    icon: Inbox,
+    icon: AcademicCap,
   },
   {
     title: "Calendar",
@@ -29,12 +34,23 @@ const items = [
     icon: Calendar,
   },
   {
-    title: "Search",
+    title: "Message",
     url: "#",
-    icon: Search,
+    icon: Message,
+  },
+
+  {
+    title: "Finance",
+    url: "#",
+    icon: Finance,
   },
   {
-    title: "Settings",
+    title: " Announcement",
+    url: "#",
+    icon: Announcement,
+  },
+  {
+    title: " Settings",
     url: "#",
     icon: Settings,
   },
@@ -47,7 +63,7 @@ export function AppSidebar() {
         <SidebarGroup className="p-5">
           <SidebarGroupLabel className="text-appPrimary text-3xl">{staticSchool.name}</SidebarGroupLabel>
           <SidebarGroupContent className="py-10">
-            <SidebarMenu>
+            <SidebarMenu className="text-grayText font-small text-[22px] tracking-wider">
               {items.map((item) => (
                 <SidebarMenuItem key={item.title}>
                   <SidebarMenuButton asChild>

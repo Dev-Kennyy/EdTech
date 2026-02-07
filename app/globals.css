@@ -4,6 +4,10 @@
 
 @theme {
   --color-appPrimary: #5D9A36;
+  --color-bgGray: #FBFBFB;
+  --color-grayText: #959595;
+  --color-pGrayText: #777777;
+  --color-appRed: #FF2524;
 
   /* !INPUT */
   --color-inputColor: #95959599;
