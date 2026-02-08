@@ -7,7 +7,7 @@ export default function Header() {
       <div>
         <h1 className="text-[32px] font-semibold">
           Welcome back,
-          <span className="text-appPrimary">{"Alao Heritage"}</span>
+          <span className="text-appPrimary pl-2">{"Alao Heritage"}</span>
         </h1>
         <p className="text-pGrayText text-[20px] font-medium">Here’s what’s happening at Premier college today.</p>
       </div>

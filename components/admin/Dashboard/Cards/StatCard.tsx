@@ -16,7 +16,7 @@ export default function StatCard({
         <p>{icon}</p>
       </div>
       <h1 className="pt-2 text font-semibold text-[24px]">{value}</h1>
-      <p className="pt-2">
+      <div className="pt-2">
         {tsTrend && tsTrend > 0 ? (
           <div className="text-appPrimary text-[12px] font-medium flex items-center">
             <UpArrow /> {tsTrend} % <span className="text-grayText pl-2">vs yesterday</span>
@@ -26,7 +26,7 @@ export default function StatCard({
             <DownArrow /> {tsTrend} % <span className="text-grayText pl-2">vs yesterday</span>
           </div>
         )} 
-      </p>
+      </div>
     </div>
   );
 }

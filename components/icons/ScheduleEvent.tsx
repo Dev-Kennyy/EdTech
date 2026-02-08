@@ -17,7 +17,7 @@ export default function ScheduleEvent() {
         height="40"
         rx="20"
         stroke="#C7E6B4"
-        stroke-width="0.5"
+        strokeWidth="0.5"
       />
       <mask
         id="mask0_351_7083"
@@ -32,27 +32,27 @@ export default function ScheduleEvent() {
           d="M29.25 13.25H11.25C10.6977 13.25 10.25 13.6977 10.25 14.25V27.25C10.25 27.8023 10.6977 28.25 11.25 28.25H29.25C29.8023 28.25 30.25 27.8023 30.25 27.25V14.25C30.25 13.6977 29.8023 13.25 29.25 13.25Z"
           fill="white"
           stroke="white"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
         />
         <path
           d="M15.25 11.25V15.25"
           stroke="white"
-          stroke-width="2"
-          stroke-linecap="round"
+          strokeWidth="2"
+          strokeLinecap="round"
         />
         <path
           d="M20.75 19.75H15.25M25.25 23.75H15.25"
           stroke="black"
-          stroke-width="2"
-          stroke-linecap="round"
+          strokeWidth="2"
+          strokeLinecap="round"
         />
         <path
           d="M25.25 11.25V15.25"
           stroke="white"
-          stroke-width="2"
-          stroke-linecap="round"
+          strokeWidth="2"
+          strokeLinecap="round"
         />
       </mask>
       <g mask="url(#mask0_351_7083)">
