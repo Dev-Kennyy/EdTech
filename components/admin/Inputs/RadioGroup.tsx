@@ -47,7 +47,7 @@ export default function RadioGroup({
                   : internalValue === opt.value
               }
               onChange={handleChange}
-              className="w-4 h-4 cursor-pointer"
+              className="w-4 h-4 cursor-pointer accent-appPrimary"
             />
             <label
               htmlFor={`${name}-${opt.value}`}

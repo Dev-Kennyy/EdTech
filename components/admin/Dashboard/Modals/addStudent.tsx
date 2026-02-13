@@ -9,11 +9,11 @@ import RadioGroup from "../../Inputs/RadioGroup";
 export default function AddStudent() {
   return (
     <div className="space-y-6">
-      <div className="bg-gray-100 rounded-2xl p-6">
+      <div className="bg-modalBg rounded-2xl p-6">
         <ModalHeader />
       </div>
 
-      <div className="bg-white rounded-2xl p-8 shadow-sm">
+      <div className="bg-modalBg rounded-2xl p-8 shadow-sm">
         <div className="flex gap-3">
           <OneOfTwo />
           <p className="text-[20px] font-medium">Step One</p>
@@ -51,6 +51,14 @@ export default function AddStudent() {
                 { label: "Female", value: "female" },
               ]}
             />
+          </div>
+          <div className="flex justify-end gap-3 align-middle">
+            <button className="bg-bgGray rounded-[30px] px-4 py-2 shadow">
+              Cancel
+            </button>
+            <button className="bg-black text-white cursor-pointer rounded-[30px] px-4 py-2 shadow">
+              Continue
+            </button>
           </div>
         </div>
       </div>
