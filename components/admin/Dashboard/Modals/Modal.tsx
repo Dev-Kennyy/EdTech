@@ -24,7 +24,7 @@ export default function Modal({ children, onClose }: Props) {
         className="
           relative
           w-full
-          max-w-[730px]
+          max-w-182.5
           mx-4
           my-6
           max-h-[calc(100vh-3.5rem)]

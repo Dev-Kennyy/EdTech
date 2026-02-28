@@ -4,8 +4,12 @@ import FourCards from "@/components/admin/Dashboard/Cards/FourCards";
 import Header from "@/components/admin/Dashboard/Header";
 import MainSection from "@/components/admin/Dashboard/main/MainSection";
 import AddStudent from "@/components/admin/Dashboard/Modals/addStudent";
+import AddStudent2 from "@/components/admin/Dashboard/Modals/addStudent2";
+import CreateCourse from "@/components/admin/Dashboard/Modals/createCourse";
 import Modal from "@/components/admin/Dashboard/Modals/Modal";
-import ModalHeader from "@/components/admin/Dashboard/Modals/ModalHeader";
+import RecordPayment from "@/components/admin/Dashboard/Modals/RecordPayment";
+import ScheduleEvent from "@/components/admin/Dashboard/Modals/scheduleEvent";
+import StaffMeeting from "@/components/admin/Dashboard/Modals/staffMeeting";
 import { ModalType } from "@/types/modal";
 import { useState } from "react";
 
@@ -15,7 +19,17 @@ export default function Page() {
   const renderModalContent = () => {
     switch (activeModal) {
       case "addStudent":
-        return <AddStudent />;
+        return <AddStudent setActiveModal={setActiveModal} />;
+      case "addStudent2":
+        return <AddStudent2 setActiveModal={setActiveModal} />;
+      case "createCourse":
+        return <CreateCourse setActiveModal={setActiveModal} />;
+      case "scheduleEvent":
+        return <ScheduleEvent setActiveModal={setActiveModal} />;
+      case "staffMeeting":
+        return <StaffMeeting setActiveModal={setActiveModal} />;
+      case "recordPayment":
+        return <RecordPayment setActiveModal={setActiveModal} />;
 
       default:
         return null;
@@ -24,9 +38,9 @@ export default function Page() {
 
   return (
     <>
-      <Header />
+      <Header setActiveModal={setActiveModal} />
       <FourCards />
-      <MainSection activeModal={activeModal} setActiveModal={setActiveModal} />
+      <MainSection setActiveModal={setActiveModal} />
       <Table />
 
       {activeModal && (

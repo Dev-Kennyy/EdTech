@@ -20,12 +20,12 @@ import Settings from "./icons/Settings";
 const items = [
   {
     title: "Dashboard",
-    url: "#",
+    url: "/admin",
     icon: Dashboard,
   },
   {
     title: "Academics",
-    url: "#",
+    url: "/admin/Academics",
     icon: AcademicCap,
   },
   {
@@ -61,7 +61,9 @@ export function AppSidebar() {
     <Sidebar>
       <SidebarContent>
         <SidebarGroup className="p-5">
-          <SidebarGroupLabel className="text-appPrimary text-3xl">{staticSchool.name}</SidebarGroupLabel>
+          <SidebarGroupLabel className="text-appPrimary text-3xl">
+            {staticSchool.name}
+          </SidebarGroupLabel>
           <SidebarGroupContent className="py-10">
             <SidebarMenu className="text-grayText font-small text-[22px] tracking-wider">
               {items.map((item) => (
